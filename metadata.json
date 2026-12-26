@@ -1,0 +1,6 @@
+{
+  "name": "FormCoach",
+  "description": "Browser-based webcam exercise form coach using MediaPipe Pose for squats and bicep curls with live skeleton overlays, angle charts, and numeric-only coaching tips.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
